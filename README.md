@@ -15,6 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/kikoz85/Tethera/releases/latest"><img src="https://img.shields.io/github/v/release/kikoz85/Tethera?label=download%20for%20Mac&color=2ED3B7" alt="Download"></a>
+  <a href="https://apps.apple.com/app/id6839968930"><img src="https://img.shields.io/badge/Mac%20App%20Store-macOS-0D96F6?logo=apple&logoColor=white" alt="Get Tethera from the Mac App Store"></a>
   <a href="https://apps.microsoft.com/detail/9PCS3NJKLCD1"><img src="https://img.shields.io/badge/Microsoft%20Store-Windows-0078D4?logo=microsoft&logoColor=white" alt="Get Tethera from the Microsoft Store"></a>
   <a href="https://www.enricofanucchi.com/en/app/tethera?utm_source=github&utm_campaign=tethera"><img src="https://img.shields.io/badge/website-enricofanucchi.com-F7941D" alt="Website"></a>
   <a href="https://github.com/sponsors/kikoz85"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?logo=githubsponsors&logoColor=white" alt="Sponsor Tethera on GitHub"></a>
@@ -116,9 +117,10 @@ outside through a VPN (for example Tailscale) or an SSH tunnel.
 
 ## Download
 
-Tethera is coming to the App Store for iPhone, iPad and Mac. The **Mac version** can be downloaded from the
-[Releases](https://github.com/kikoz85/Tethera/releases) page of this repository, where every new version is
-published with its release notes. The Mac app updates itself when a new version comes out.
+On **Mac**, get Tethera from the [Mac App Store](https://apps.apple.com/app/id6839968930): it installs with one click and updates
+itself. It can also be downloaded from the [Releases](https://github.com/kikoz85/Tethera/releases) page of this
+repository, where every new version is published with its release notes; this version updates itself too.
+The **iPhone and iPad** version is coming to the App Store soon.
 
 On **Windows**, get Tethera from the [Microsoft Store](https://apps.microsoft.com/detail/9PCS3NJKLCD1): signed by Microsoft, it installs without warnings and
 updates itself. The **Windows and Linux packages** are also on the Releases page, with the same layout and features

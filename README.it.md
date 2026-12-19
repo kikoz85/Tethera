@@ -15,6 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/kikoz85/Tethera/releases/latest"><img src="https://img.shields.io/github/v/release/kikoz85/Tethera?label=scarica%20per%20Mac&color=2ED3B7" alt="Scarica"></a>
+  <a href="https://apps.apple.com/app/id6839968930"><img src="https://img.shields.io/badge/Mac%20App%20Store-macOS-0D96F6?logo=apple&logoColor=white" alt="Scarica Tethera dal Mac App Store"></a>
   <a href="https://apps.microsoft.com/detail/9PCS3NJKLCD1"><img src="https://img.shields.io/badge/Microsoft%20Store-Windows-0078D4?logo=microsoft&logoColor=white" alt="Scarica Tethera dal Microsoft Store"></a>
   <a href="https://www.enricofanucchi.com/it/app/tethera?utm_source=github&utm_campaign=tethera"><img src="https://img.shields.io/badge/sito-enricofanucchi.com-F7941D" alt="Sito"></a>
   <a href="https://github.com/sponsors/kikoz85"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?logo=githubsponsors&logoColor=white" alt="Sostieni Tethera su GitHub"></a>
@@ -120,9 +121,10 @@ fuori tramite una VPN (per esempio Tailscale) o un tunnel SSH.
 
 ## Download
 
-Tethera arriverà sull'App Store per iPhone, iPad e Mac. La **versione per Mac** si scarica dalla pagina
-[Releases](https://github.com/kikoz85/Tethera/releases) di questo repository, dove ogni nuova versione è pubblicata
-con le sue note. L'app per Mac si aggiorna da sola quando esce una nuova versione.
+Su **Mac** scarica Tethera dal [Mac App Store](https://apps.apple.com/app/id6839968930): si installa con un clic e si aggiorna da
+sola. Si scarica anche dalla pagina [Releases](https://github.com/kikoz85/Tethera/releases) di questo repository,
+dove ogni nuova versione è pubblicata con le sue note; anche questa versione si aggiorna da sola.
+La versione per **iPhone e iPad** arriverà presto sull'App Store.
 
 Su **Windows** scarica Tethera dal [Microsoft Store](https://apps.microsoft.com/detail/9PCS3NJKLCD1): firmata da Microsoft, si installa senza avvisi e si
 aggiorna da sola. I **pacchetti per Windows e Linux** sono anche nella pagina Releases, con la stessa impostazione e
